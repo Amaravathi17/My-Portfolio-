@@ -1330,3 +1330,64 @@ img { max-width: 100%; display: block; }
   .resume-points { grid-template-columns: 1fr; }
   .form-row { grid-template-columns: 1fr; }
 }
+
+/* ─── Strict Mobile Override (Under 768px) ─── */
+@media screen and (max-width: 768px) {
+  html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .projects .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .projects-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 18px !important;
+    width: 100% !important;
+  }
+
+  .project-card {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+  }
+
+  .project-img-wrap {
+    width: 100% !important;
+    height: 180px !important;
+    min-height: 180px !important;
+    max-height: 180px !important;
+  }
+
+  .project-overlay {
+    opacity: 1 !important;
+    background: linear-gradient(to top, rgba(11, 12, 16, 0.75), transparent 60%) !important;
+    align-items: flex-end !important;
+    justify-content: flex-end !important;
+    padding: 12px !important;
+  }
+
+  .project-content {
+    width: 100% !important;
+    padding: 16px !important;
+    text-align: left !important;
+  }
+
+  .project-tags {
+    justify-content: flex-start !important;
+  }
+
+  .project-footer {
+    width: 100% !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    gap: 8px !important;
+  }
+}
