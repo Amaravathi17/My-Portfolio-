@@ -1299,8 +1299,33 @@ img { max-width: 100%; display: block; }
   .profile-wrapper { width: 220px; height: 270px; }
   .about-single-card { padding: 28px; }
   .about-highlights { grid-template-columns: 1fr; }
-  .project-card { flex-direction: column; }
-  .project-img-wrap { width: 100%; height: 160px; }
+
+  /* Mobile Project Cards Alignment Fix */
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .project-card {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .project-img-wrap {
+    width: 100%;
+    height: 180px;
+    min-height: 180px;
+  }
+
+  .project-content {
+    padding: 16px;
+  }
+
+  .project-footer {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
   .resume-content { flex-direction: column; }
   .resume-points { grid-template-columns: 1fr; }
   .form-row { grid-template-columns: 1fr; }
